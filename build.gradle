@@ -43,6 +43,10 @@ runs {
 
     client {
         systemProperty 'neoforge.enabledGameTestNamespaces', project.mod_id
+
+        devLogin {
+            enabled true
+        }
     }
 
     server {

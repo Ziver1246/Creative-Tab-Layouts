@@ -24,14 +24,22 @@ config="tab_layouts.mixins.json"
 
 [[dependencies.tab_layouts]]
 modId="neoforge"
-mandatory=true
-versionRange="[21.1.250,)"
+type="required"
+versionRange="[21.1.265,)"
 ordering="NONE"
 side="BOTH"
 
 [[dependencies.tab_layouts]]
 modId="minecraft"
-mandatory=true
+type="required"
 versionRange="[1.21.1]"
 ordering="NONE"
 side="BOTH"
+
+[[dependencies.tab_layouts]]
+modId="tab_organizer"
+type="discouraged"
+versionRange="[3.0.0,)"
+ordering="NONE"
+side="CLIENT"
+reason="Integration with Creative Tab Organizer 3.0.0 and newer is not supported by CTL 1.x."
