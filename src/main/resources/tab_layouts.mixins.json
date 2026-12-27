@@ -1,19 +1,10 @@
 {
   "required": true,
-  "package": "com.ziver.tab_layouts.internal.mixins",
+  "package": "com.ziver.tab_layouts.mixins",
   "refmap": "tab_layouts.refmap.json",
   "compatibilityLevel": "JAVA_21",
-  "mixins": [
-    "CreativeModeTabMixin"
-  ],
-  "client": [
-    "client.CreativeModeInventoryScreenAccessor",
-    "client.CreativeModeInventoryScreenMixin",
-    "client.InventoryScreenMixin",
-    "client.ItemPickerMenuAccessor",
-    "client.ItemPickerMenuMixin",
-    "client.ScreenAccessor"
-  ],
+  "mixins": [],
+  "client": [],
   "injectors": {
     "defaultRequire": 1
   },

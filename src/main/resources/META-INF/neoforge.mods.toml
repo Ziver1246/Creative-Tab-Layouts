@@ -11,16 +11,11 @@ authors="Ziver1246"
 updateJSONURL="https://raw.githubusercontent.com/Ziver1246/Ziver1246-Modding/main/Creative_Tab_Layouts/creative_tab_layouts-updates.json"
 displayURL="https://www.curseforge.com/minecraft/mc-mods/creative-tab-layouts"
 description='''
-Adds page-based organization to Creative Tabs, allowing modders to group items into structured pages, subtabs, and collapsible sections with visual headers, banner pages, custom layouts, JSON-driven visuals, and optional sprite animations.
-
-Includes a lightweight public API for building and extending layouts, querying resolved layout data, and reusing CTL headers and banners in external interfaces.
-
-Designed to improve navigation and presentation for large, content-heavy mods while remaining simple to integrate.
+Redesigns Minecraft's Creative Inventory through a structured and extensible content organization system.
 '''
 
 [[mixins]]
 config="tab_layouts.mixins.json"
-
 
 [[dependencies.tab_layouts]]
 modId="neoforge"
@@ -35,11 +30,3 @@ type="required"
 versionRange="[1.21.1]"
 ordering="NONE"
 side="BOTH"
-
-[[dependencies.tab_layouts]]
-modId="tab_organizer"
-type="discouraged"
-versionRange="[3.0.0,)"
-ordering="NONE"
-side="CLIENT"
-reason="Integration with Creative Tab Organizer 3.0.0 and newer is not supported by CTL 1.x."
